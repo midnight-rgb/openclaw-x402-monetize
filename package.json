@@ -1,0 +1,60 @@
+{
+  "name": "openclaw-x402-monetize",
+  "version": "1.0.0",
+  "description": "OpenClaw-native x402 monetization wrapper for existing skills and HTTP tools.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "openclaw-x402-monetize": "dist/server.js"
+  },
+  "files": [
+    "dist",
+    "openclaw",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/server.ts",
+    "start": "node dist/server.js",
+    "test": "vitest run",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "openclaw",
+    "x402",
+    "solana",
+    "usdc",
+    "monetization",
+    "skill"
+  ],
+  "author": "Morpheus",
+  "license": "MIT",
+  "dependencies": {
+    "@x402/core": "^2.16.0",
+    "@x402/express": "^2.16.0",
+    "@x402/svm": "^2.16.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "morgan": "^1.10.1",
+    "stripe": "^18.5.0",
+    "zod": "^3.25.76"
+  },
+  "overrides": {
+    "esbuild": "^0.28.1",
+    "ws": "^8.21.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.23",
+    "@types/morgan": "^1.9.10",
+    "@types/node": "^24.0.5",
+    "@types/supertest": "^6.0.3",
+    "supertest": "^7.1.1",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}
